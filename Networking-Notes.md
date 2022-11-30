@@ -1,7 +1,7 @@
 # OS/Brand
 
 ## Network:
-### Cisco:
+### [Cisco:](https://github.com/bigj19995/Network-Notes/wiki/Cisco)
 * 2960
 * 2960x
 ### Dell:
