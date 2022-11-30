@@ -1,6 +1,5 @@
 ## Switch 
-* 2960
-* 2960x
+* catalyst
 
 ## Router
 * 891
