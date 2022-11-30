@@ -2,6 +2,8 @@
 
 ## Network:
 ### Cisco:
+* 2960
+* 2960x
 ### Dell:
 ### Meraki:
 ### Unifi:
